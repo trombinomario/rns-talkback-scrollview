@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "rns-talkback-scrollview",
+    "slug": "rns-talkback-scrollview",
+    "platforms": ["android"],
+    "android": { "package": "com.example.rnstalkback" }
+  }
+}
